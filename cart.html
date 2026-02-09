@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <title>Add to Cart Page</title>
+  </head>
+  <body>
+    <!------------ Announcement Bar ------------>
+    <div
+      class="bg-black w-full text-white py-2 px-4 flex justify-center items-center"
+    >
+      <p class="text-xs md:text-sm font-normal text-center">
+        Sign up and get 20% off to your first order.
+        <a href="#" class="font-medium underline cursor-pointer ml-1"
+          >Sign Up Now</a
+        >
+      </p>
+    </div>
+    <!------------ NavBar ------------>
+   <nav class="bg-white sticky top-0 z-50 shadow-sm border-b border-gray-100">
+  <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4 md:gap-8">
+    
+    <div class="flex items-center gap-4 lg:gap-10 flex-1">
+      <label for="menu-toggle" class="lg:hidden cursor-pointer text-2xl">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <a href="index.html">
+        <h1 class="font-bold text-2xl md:text-3xl text-black">SHOP.CO</h1>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-6 text-black/60 whitespace-nowrap">
+        <li class="flex items-center gap-1">
+          <a href="category.html" class="hover:text-black">Shop</a>
+          <i class="fa-solid fa-chevron-down text-xs"></i>
+        </li>
+        <li><a href="#on-sale" class="hover:text-black">On Sale</a></li>
+        <li><a href="#new-arrivals" class="hover:text-black">New Arrivals</a></li>
+        <li><a href="#brands-section" class="hover:text-black">Brands</a></li>
+      </ul>
+
+      <div class="hidden md:flex flex-1 bg-[#F0F0F0] rounded-full px-4 py-2 items-center gap-3">
+        <i class="fa-solid fa-magnifying-glass text-black/40"></i>
+        <input type="text" placeholder="Search for products..." class="bg-transparent outline-none w-full text-sm" />
+      </div>
+    </div>
+
+    <div class="flex items-center gap-4 text-2xl">
+      
+      <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping cursor-pointer hover:text-gray-600"></i>
+      </a>
+      <i class="fa-regular fa-circle-user cursor-pointer hover:text-gray-600"></i>
+    </div>
+  </div>
+
+  <div class="fixed inset-0 bg-white z-[60] flex flex-col p-6 transition-transform duration-300 -translate-x-full peer-checked:translate-x-0 lg:hidden">
+    <div class="flex justify-between items-center mb-8">
+      <h1 class="font-bold text-2xl">SHOP.CO</h1>
+      <label for="menu-toggle" class="cursor-pointer text-2xl">
+        <i class="fa-solid fa-xmark"></i>
+      </label>
+    </div>
+
+    <ul class="flex flex-col gap-6 text-xl font-medium">
+      <li><a href="category.html" class="flex justify-between">Shop <i class="fa-solid fa-chevron-right text-sm pt-2"></i></a></li>
+      <li><a href="#on-sale">On Sale</a></li>
+      <li><a href="#new-arrivals">New Arrivals</a></li>
+      <li><a href="#brands-section">Brands</a></li>
+    </ul>
+  </div>
+
+  <label for="menu-toggle" class="fixed inset-0 bg-black/50 z-[55] hidden peer-checked:block lg:hidden"></label>
+</nav>
+    <!-- Add to Cart -->
+
+    <main class="max-w-[1240px] mx-auto px-4 py-8">
+      <nav class="flex items-center gap-2 text-black/60 text-sm mb-6">
+        <a href="index.html" class="hover:text-black">Home</a>
+        <i class="fa-solid fa-chevron-right text-[10px]"></i>
+        <span class="text-black font-medium">Cart</span>
+      </nav>
+
+      <h2 class="text-3xl md:text-4xl font-extrabold uppercase mb-8">
+        Your Cart
+      </h2>
+
+      <div class="flex flex-col lg:flex-row gap-5">
+        <div
+          class="w-full lg:w-[62%] border border-black/10 rounded-[20px] p-5 md:p-6 flex flex-col gap-6"
+        >
+          <div class="flex gap-4 pb-6 border-b border-black/10">
+            <div
+              class="w-24 h-24 md:w-32 md:h-32 bg-[#F0EEED] rounded-[10px] overflow-hidden shrink-0"
+            >
+              <img
+                src="Images/Frame 33.png"
+                class="w-full h-full object-contain"
+              />
+            </div>
+
+            <div class="flex-1 flex flex-col justify-between">
+              <div class="flex justify-between items-start">
+                <div>
+                  <h3 class="font-bold text-base md:text-xl">
+                    Gradient Graphic T-shirt
+                  </h3>
+                  <p class="text-xs md:text-sm mt-1">
+                    Size: <span class="text-black/60">Large</span>
+                  </p>
+                  <p class="text-xs md:text-sm">
+                    Color: <span class="text-black/60">White</span>
+                  </p>
+                </div>
+                <button
+                  class="text-red-500 text-lg md:text-xl hover:scale-110 transition-transform"
+                >
+                  <i class="fa-solid fa-trash-can"></i>
+                </button>
+              </div>
+
+              <div class="flex justify-between items-center mt-2">
+                <span class="font-bold text-xl md:text-2xl">$145</span>
+                <div
+                  class="flex items-center gap-4 bg-[#F0F0F0] px-4 py-2 rounded-full"
+                >
+                  <button class="font-bold text-lg hover:text-black/60">
+                    -
+                  </button>
+                  <span class="font-bold text-sm md:text-base">1</span>
+                  <button class="font-bold text-lg hover:text-black/60">
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-4 pb-6 border-b border-black/10">
+            <div
+              class="w-24 h-24 md:w-32 md:h-32 bg-[#F0EEED] rounded-[10px] overflow-hidden shrink-0"
+            >
+              <img
+                src="Images/image 8.png"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <div class="flex-1 flex flex-col justify-between">
+              <div class="flex justify-between items-start">
+                <div>
+                  <h3 class="font-bold text-base md:text-xl">
+                    Checkered Shirt
+                  </h3>
+                  <p class="text-xs md:text-sm mt-1">
+                    Size: <span class="text-black/60">Medium</span>
+                  </p>
+                  <p class="text-xs md:text-sm">
+                    Color: <span class="text-black/60">Red</span>
+                  </p>
+                </div>
+                <button class="text-red-500 text-lg md:text-xl">
+                  <i class="fa-solid fa-trash-can"></i>
+                </button>
+              </div>
+              <div class="flex justify-between items-center mt-2">
+                <span class="font-bold text-xl md:text-2xl">$180</span>
+                <div
+                  class="flex items-center gap-4 bg-[#F0F0F0] px-4 py-2 rounded-full"
+                >
+                  <button class="font-bold">-</button>
+                  <span class="font-bold">1</span>
+                  <button class="font-bold">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div
+              class="w-24 h-24 md:w-32 md:h-32 bg-[#F0EEED] rounded-[10px] overflow-hidden shrink-0"
+            >
+              <img
+                src="Images/image 9.png"
+                class="w-full h-full object-contain"
+              />
+            </div>
+            <div class="flex-1 flex flex-col justify-between">
+              <div class="flex justify-between items-start">
+                <div>
+                  <h3 class="font-bold text-base md:text-xl">
+                    Skinny Fit Jeans
+                  </h3>
+                  <p class="text-xs md:text-sm mt-1">
+                    Size: <span class="text-black/60">Large</span>
+                  </p>
+                  <p class="text-xs md:text-sm">
+                    Color: <span class="text-black/60">Blue</span>
+                  </p>
+                </div>
+                <button class="text-red-500 text-lg md:text-xl">
+                  <i class="fa-solid fa-trash-can"></i>
+                </button>
+              </div>
+              <div class="flex justify-between items-center mt-2">
+                <span class="font-bold text-xl md:text-2xl">$240</span>
+                <div
+                  class="flex items-center gap-4 bg-[#F0F0F0] px-4 py-2 rounded-full"
+                >
+                  <button class="font-bold">-</button>
+                  <span class="font-bold">1</span>
+                  <button class="font-bold">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="w-full lg:w-[38%] h-fit border border-black/10 rounded-[20px] p-6 flex flex-col gap-5"
+        >
+          <h3 class="text-2xl font-bold">Order Summary</h3>
+
+          <div
+            class="flex flex-col gap-4 text-lg border-b border-black/10 pb-5"
+          >
+            <div class="flex justify-between text-black/60">
+              <span>Subtotal</span
+              ><span class="text-black font-bold">$585</span>
+            </div>
+            <div class="flex justify-between text-black/60">
+              <span>Discount (-20%)</span
+              ><span class="text-red-500 font-bold">-$113</span>
+            </div>
+            <div class="flex justify-between text-black/60">
+              <span>Delivery Fee</span
+              ><span class="text-black font-bold">$15</span>
+            </div>
+          </div>
+
+          <div class="flex justify-between text-xl md:text-2xl font-bold">
+            <span>Total</span>
+            <span>$467</span>
+          </div>
+
+          <div class="flex gap-3">
+            <div
+              class="flex-1 flex items-center gap-3 bg-[#F0F0F0] px-4 py-3 rounded-full"
+            >
+              <i class="fa-solid fa-tag text-black/40"></i>
+              <input
+                type="text"
+                placeholder="Add promo code"
+                class="bg-transparent outline-none w-full text-sm"
+              />
+            </div>
+            <button
+              class="bg-black text-white px-8 py-3 rounded-full font-medium hover:bg-black/90 transition-all"
+            >
+              Apply
+            </button>
+          </div>
+
+          <button
+            class="w-full bg-black text-white py-4 rounded-full font-medium flex items-center justify-center gap-2 hover:bg-black/90 transition-all"
+          >
+            Go to Checkout <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- footer -->
+
+     <footer class="mt-20 relative">
+      <div class="max-w-[1240px] mx-auto px-4 relative z-10 -mb-24 md:-mb-20">
+        <div
+          class="bg-black rounded-[20px] py-9 px-6 md:px-16 flex flex-col md:flex-row justify-between items-center gap-8"
+        >
+          <h2
+            class="text-white text-3xl md:text-5xl font-extrabold leading-tight max-w-[550px] uppercase"
+          >
+            Stay upto date about our latest offers
+          </h2>
+
+          <div class="flex flex-col gap-3 w-full md:w-[350px]">
+            <div class="relative w-full">
+              <i
+                class="fa-regular fa-envelope absolute left-4 top-1/2 -translate-y-1/2 text-black/40"
+              ></i>
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                class="w-full py-3 pl-12 pr-4 rounded-full bg-white text-black focus:outline-none text-sm md:text-base"
+              />
+            </div>
+            <button
+              class="w-full py-3 rounded-full bg-white text-black font-medium hover:bg-gray-200 transition-all text-sm md:text-base"
+            >
+              Subscribe to Newsletter
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[#F0F0F0] pt-40 pb-10 px-4">
+        <div class="max-w-[1240px] mx-auto">
+          <div
+            class="grid grid-cols-1 md:grid-cols-5 gap-10 border-b border-black/10 pb-12"
+          >
+            <div class="md:col-span-1 flex flex-col gap-6">
+              <h1 class="text-3xl font-extrabold">SHOP.CO</h1>
+              <p class="text-black/60 text-sm leading-relaxed">
+                We have clothes that suit your style and which you’re proud to
+                wear. From women to men.
+              </p>
+              <div class="flex gap-3">
+                <div
+                  class="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center bg-white hover:bg-black hover:text-white transition-all cursor-pointer"
+                >
+                  <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div
+                  class="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center bg-black text-white cursor-pointer"
+                >
+                  <i class="fa-brands fa-facebook-f"></i>
+                </div>
+                <div
+                  class="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center bg-white hover:bg-black hover:text-white transition-all cursor-pointer"
+                >
+                  <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div
+                  class="w-8 h-8 rounded-full border border-black/10 flex items-center justify-center bg-white hover:bg-black hover:text-white transition-all cursor-pointer"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+              <div>
+                <h4
+                  class="font-bold uppercase mb-4 tracking-widest text-sm md:text-base"
+                >
+                  Company
+                </h4>
+                <ul class="flex flex-col gap-3 text-black/60 text-sm">
+                  <li class="hover:text-black cursor-pointer">About</li>
+                  <li class="hover:text-black cursor-pointer">Features</li>
+                  <li class="hover:text-black cursor-pointer">Works</li>
+                  <li class="hover:text-black cursor-pointer">Career</li>
+                </ul>
+              </div>
+              <div>
+                <h4
+                  class="font-bold uppercase mb-4 tracking-widest text-sm md:text-base"
+                >
+                  Help
+                </h4>
+                <ul class="flex flex-col gap-3 text-black/60 text-sm">
+                  <li class="hover:text-black cursor-pointer">
+                    Customer Support
+                  </li>
+                  <li class="hover:text-black cursor-pointer">
+                    Delivery Details
+                  </li>
+                  <li class="hover:text-black cursor-pointer">
+                    Terms & Conditions
+                  </li>
+                  <li class="hover:text-black cursor-pointer">
+                    Privacy Policy
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <h4
+                  class="font-bold uppercase mb-4 tracking-widest text-sm md:text-base"
+                >
+                  FAQ
+                </h4>
+                <ul class="flex flex-col gap-3 text-black/60 text-sm">
+                  <li class="hover:text-black cursor-pointer">Account</li>
+                  <li class="hover:text-black cursor-pointer">
+                    Manage Deliveries
+                  </li>
+                  <li class="hover:text-black cursor-pointer">Orders</li>
+                  <li class="hover:text-black cursor-pointer">Payments</li>
+                </ul>
+              </div>
+              <div>
+                <h4
+                  class="font-bold uppercase mb-4 tracking-widest text-sm md:text-base"
+                >
+                  Resources
+                </h4>
+                <ul class="flex flex-col gap-3 text-black/60 text-sm">
+                  <li class="hover:text-black cursor-pointer">Free eBooks</li>
+                  <li class="hover:text-black cursor-pointer">
+                    Development Tutorial
+                  </li>
+                  <li class="hover:text-black cursor-pointer">How to - Blog</li>
+                  <li class="hover:text-black cursor-pointer">
+                    Youtube Playlist
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-between items-center pt-8 gap-4"
+          >
+            <p class="text-black/60 text-xs md:text-sm">
+              Shop.co © 2000-2023, All Rights Reserved
+            </p>
+            <div class="flex items-center gap-2">
+              <img
+                src="https://icon2.cleanpng.com/20180501/whw/avs0npgbz.webp"
+                alt="Visa"
+                class="h-6 md:h-8 cursor-pointer"
+              />
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjFkDYX1iaKGAcCaL6kPbuJDHvqx7mG8F7eA&s"
+                alt="Master"
+                class="h-6 md:h-8 cursor-pointer"
+              />
+              <img
+                src="https://e7.pngegg.com/pngimages/424/318/png-clipart-paypal-here-chip-card-reader-emv-accepts-payments-with-magnetic-stripe-chip-card-contactless-or-apple-pay-from-pac-supplies-usa-logo-product-design-computer-donate-button-blue-text.png"
+                alt="Paypal"
+                class="h-6 md:h-8 cursor-pointer"
+              />
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfp_3jN-zgVDJzWjr1I4lKWWRothBbWHb8hQ&s"
+                alt="Apple"
+                class="h-6 md:h-8 cursor-pointer"
+              />
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR4ArUxtci1ip0bL0K9hs9QtwcJGy_gu9iYA&s"
+                alt="Google"
+                class="h-6 md:h-8 cursor-pointer"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
